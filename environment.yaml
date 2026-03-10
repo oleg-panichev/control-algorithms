@@ -1,0 +1,7 @@
+name: sim_control_algorithms
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy<2
+  - pip

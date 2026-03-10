@@ -1,0 +1,24 @@
+[project]
+name = "sim-control-algorithms"
+version = "0.1.0"
+description = "Guidance controllers (private)"
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "sim-core>=0.1.0",
+    "numpy>=1.24,<2",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["sim_control_algorithms*"]
+
+[tool.uv.sources]
+sim-core = { path = "../sim_core" }
